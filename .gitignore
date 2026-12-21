@@ -1,0 +1,4 @@
+.venv/
+nlp_course_env/
+.ipynb_checkpoints/
+__pycache__/
